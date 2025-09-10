@@ -1,0 +1,45 @@
+# Dependencies & build
+/node_modules/
+/vendor/
+/public/build
+/public/hot
+/public/storage
+
+# Storage & cache
+/storage/*.key
+/storage/logs/
+/storage/framework/
+/storage/app/        # ⬅️ tambahan: cegah file upload lokal ikut ke repo
+/bootstrap/cache/*.php
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# PHPUnit
+.phpunit.result.cache
+.phpunit.cache
+
+# Homestead & tooling
+Homestead.json
+Homestead.yaml
+auth.json
+
+# IDE/Editor
+/.fleet
+/.idea
+/.vscode
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Tooling logs (pakai wildcard biar aman)
+npm-debug.log*
+yarn-error.log*
+
+# (Opsional) Kalau pakai SQLite lokal
+database/*.sqlite*
+
+z*.html
